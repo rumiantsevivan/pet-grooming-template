@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Book a Groom</title>
+<meta name="description" content="Book a grooming appointment for your dog or cat, or call us. Address, hours and directions." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="contact">
+<div id="header"></div>
+
+<section class="section--tight">
+  <div class="wrap">
+    <div class="sec-head center" id="contactHead"></div>
+    <div class="info-grid">
+      <!-- BOOKING FORM -->
+      <div>
+        <form class="form" id="bookForm" novalidate>
+          <div class="prefill-note" id="prefillNote" style="display:none"></div>
+          <div class="row">
+            <div class="field"><label>Your name *</label><input type="text" name="owner" placeholder="Your name" required></div>
+            <div class="field"><label>Phone *</label><input type="tel" name="phone" placeholder="(___) ___-____" required></div>
+          </div>
+          <div class="field"><label>Email</label><input type="email" name="email" placeholder="you@email.com"></div>
+          <div class="row">
+            <div class="field"><label>Pet's name</label><input type="text" name="pet" placeholder="e.g. Bella"></div>
+            <div class="field"><label>Dog or cat?</label>
+              <select name="type"><option value="">Select…</option><option>Dog</option><option>Cat</option><option>Other</option></select></div>
+          </div>
+          <div class="row">
+            <div class="field"><label>Breed</label><input type="text" name="breed" placeholder="e.g. Goldendoodle"></div>
+            <div class="field"><label>Pet size</label><select name="size" id="sizeSelect"></select></div>
+          </div>
+          <div class="field"><label>Service needed</label><select name="service" id="svcSelect"></select></div>
+          <div class="row">
+            <div class="field"><label>Preferred date</label><select name="date" id="dateSelect"></select></div>
+            <div class="field"><label>Drop-off time</label><select name="time" id="timeSelect"></select></div>
+          </div>
+          <div class="field"><label>Notes (temperament, special needs)</label><textarea name="notes" placeholder="Anything we should know to keep your pet comfortable?"></textarea></div>
+          <button class="btn btn--primary btn--block btn--lg" type="submit">Request booking</button>
+          <p class="form__note">We'll confirm by phone or email — usually the same day.</p>
+        </form>
+        <div class="form form-success" id="formSuccess">
+          <div class="form-success__check"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#3FA796" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <h3>Booking requested!</h3>
+          <p>Thanks! We've got your pet's details and will be in touch shortly to confirm.</p>
+        </div>
+      </div>
+      <!-- INFO + MAP -->
+      <div id="contactInfo"></div>
+    </div>
+  </div>
+</section>
+
+<div id="footer"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
